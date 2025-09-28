@@ -1,0 +1,10 @@
+@if (nodes && nodes.length) {
+<ul>
+  @for (node of nodes; track $index) {
+  <li>
+    - {{ node?.name }}
+    <app-tree-node [nodes]="node?.children??[]"></app-tree-node>
+  </li>
+  }
+</ul>
+}

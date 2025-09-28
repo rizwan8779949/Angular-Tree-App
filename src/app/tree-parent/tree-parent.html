@@ -1,0 +1,10 @@
+<h3>Flat Tree Structure:</h3>
+<pre>{{ flatTree | json }}</pre>
+
+<h3>Output Tree Structure:</h3>
+<ul>
+  <li>
+    {{ treeData.name }}
+    <app-tree-node [nodes]="treeData.children??[]"></app-tree-node>
+  </li>
+</ul>
