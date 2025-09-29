@@ -3,7 +3,7 @@ import { TreeNode } from '../tree-node/tree-node';
 import { CommonModule } from '@angular/common';
 export interface TreeNodeInterface {
   name: string;
-  children?: TreeNodeInterface[];
+  children: TreeNodeInterface[];
 }
 
 @Component({
